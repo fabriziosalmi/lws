@@ -1,0 +1,7 @@
+{
+  "gate_options": {
+    "config_parse_error": {
+      "exclude_paths": ["docs/search.json"]
+    }
+  }
+}
