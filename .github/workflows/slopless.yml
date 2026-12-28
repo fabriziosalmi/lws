@@ -27,7 +27,7 @@ jobs:
       # Pinned to a commit rather than @v1: a moving tag means trusting the
       # upstream repository not to change under us.
       - name: Run slopless
-        uses: fabriziosalmi/slopless@ac592ee0b0911c3071faf36871284dc487089886 # v1.18.2
+        uses: fabriziosalmi/slopless@2308fa027dedeec0acefd9af08e5595e0580db13 # v1.18.3
         with:
           patterns: "**/*.py *.md docs/**/*.md docs/**/*.html docs/assets/**/*.js docs/assets/**/*.css"
           format: sarif
@@ -43,7 +43,7 @@ jobs:
           && (github.event_name != 'pull_request'
               || github.event.pull_request.head.repo.full_name == github.repository)
         continue-on-error: true
-        uses: github/codeql-action/upload-sarif@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/upload-sarif@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           sarif_file: slopless.sarif
           category: slopless
